@@ -8,7 +8,7 @@ Technical articles and in-depth analysis.
    :caption: Articles
 
    prepositions_in_on_at_cognitive_guide
-   logical_structure_notes.rst
+   logical_structure_notes
    writing-practice-01
    writing-practice-task1-25112026
    writing-practice-task2-27112026
