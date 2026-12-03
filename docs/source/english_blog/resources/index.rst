@@ -1,18 +1,11 @@
-Resources
+Resource
 =========
 
-Useful resources and references.
+Tổng hợp tài nguyên cho tiếng anh
 
 .. toctree::
    :maxdepth: 2
    :caption: Resources
 
-   economy/index
-   politics/index
-   technology/index
-   environment/index
-   education/index
-   health/index
-   science/index
-   culture/index
-   society/index
+   lexical_res/index
+   vocab_res/index

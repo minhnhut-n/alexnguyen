@@ -1,5 +1,5 @@
-Preposition correctively understanding: IN - ON - AT
-========================================================
+Preposition correctively understanding
+======================================
 
 Tiếp Cận Theo Ngôn Ngữ Học Tri Nhận (Cognitive Linguistics)
 -------------------------------------------------------------

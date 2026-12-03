@@ -225,6 +225,9 @@ Sau khi chỉnh sửa hoặc tạo mới Unit file, bắt buộc phải báo cho
    # Tip: Kích hoạt + Chạy ngay lập tức bằng 1 lệnh
    sudo systemctl enable --now myservice
 
+   # Gửi signal kill service
+   sudo systemctl kill --signal=SIGKILL <service-name>
+
 ----
 
 8. MONITORING & LOGGING VỚI JOURNALCTL
