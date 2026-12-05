@@ -5,16 +5,16 @@ Linux Service: Từ C Program đến systemd Service
 .. note::
 
    **Mục tiêu tài liệu:**
-   Hướng dẫn chi tiết quy trình xây dựng một Linux Service từ con số 0: khởi đầu bằng một chương trình C đơn giản, chuẩn hóa kiến trúc sản xuất (Production-ready), và đưa vào quản lý tập trung bằng ``systemd``. Đồng thời, kết nối tư duy quản lý Service với **Linux Kernel Internals** (Process Creation, Signals, Virtual Memory, Scheduler).
+   Hướng dẫn chi tiết quy trình xây dựng một Linux Service từ con số 0: khởi đầu bằng một chương trình C đơn giản, chuẩn hóa kiến trúc sản xuất (*Production-ready*), và đưa vào quản lý tập trung bằng ``systemd``. Đồng thời, kết nối tư duy quản lý Service với **Linux Kernel Internals** (Process Creation, Signals, Virtual Memory, Scheduler).
 
 .. contents:: **Mục lục điều hướng**
-   :depth: 2
+   :depth: 1
    :local:
 
 ----
 
-0. TỔNG QUAN LUỒNG PHÁT TRIỂN & VẬN HÀNH
-----------------------------------------
+0. Tổng quan luồng phát triển và vận hành
+-----------------------------------------
 
 Luồng di chuyển từ mã nguồn đến môi trường Runtime:
 
@@ -40,7 +40,7 @@ Luồng di chuyển từ mã nguồn đến môi trường Runtime:
 
 ----
 
-1. XÂY DỰNG CHƯƠNG TRÌNH C ĐƠN GIẢN
+1. Xây dựng chương trình C đơn giản
 ------------------------------------
 
 Trước khi được ``systemd`` quản lý, một Service bản chất chỉ là một **Linux Process** chuẩn.
@@ -53,12 +53,12 @@ Tạo file mã nguồn ``myservice.c``:
    #include <unistd.h>
    #include <signal.h>
 
-   static volatile sig_atomic_t running - 1;
+   static volatile sig_atomic_t running = 1;
 
    static void handle_signal(int sig)
    {
        (void)sig;
-       running - 0;
+       running = 0;
    }
 
    int main(void)
@@ -80,11 +80,11 @@ Tạo file mã nguồn ``myservice.c``:
 
 .. important::
 
-   **Điểm then chốt:** Chương trình cần lắng nghe tín hiệu ``SIGTERM`` (tín hiệu dừng mặc định do ``systemd`` gửi đến) để thoát vòng lặp và dọn dẹp bộ nhớ trước khi terminated.
+   **Điểm then chốt:** Chương trình cần lắng nghe tín hiệu ``SIGTERM`` (tín hiệu dừng mặc định do ``systemd`` gửi đến) để thoát vòng lặp và dọn dẹp bộ nhớ trước khi kết thúc (*terminated*).
 
 ----
 
-2. BIÊN DỊCH VÀ KIỂM TRA ĐỘC LẬP (BUILD & LOCAL TEST)
+2. Biên dịch và kiểm tra độc lập (Build & Local Test)
 -----------------------------------------------------
 
 Tách bạch quá trình Build và Runtime để tránh xung đột file hệ thống:
@@ -102,7 +102,7 @@ Tách bạch quá trình Build và Runtime để tránh xung đột file hệ th
 
 ----
 
-3. THIẾT KẾ SERVICE CONTRACT (SẢN XUẤT)
+3. Thiết kế Service Contract (Sản xuất)
 ---------------------------------------
 
 Trước khi viết file cấu hình cho ``systemd``, cần xác định **Service Contract** (các ràng buộc vận hành):
@@ -122,13 +122,13 @@ Trước khi viết file cấu hình cho ``systemd``, cần xác định **Servi
    * - **Logging**
      - Xuất ra ``stdout``/``stderr`` để ``journald`` tự động thu gom.
    * - **Restart Policy**
-     - Khởi động lại khi crash: ``Restart-on-failure``
+     - Khởi động lại khi crash: ``Restart=on-failure``
    * - **Shutdown Behavior**
-     - Xử lý ``SIGTERM`` để giải phóng tài nguyên (Graceful Shutdown).
+     - Xử lý ``SIGTERM`` để giải phóng tài nguyên (*Graceful Shutdown*).
 
 ----
 
-4. CÀI ĐẶT BINARY VÀO HỆ THỐNG (INSTALLATION)
+4. Cài đặt binary vào hệ thống (Installation)
 ----------------------------------------------
 
 Đưa binary đã build vào thư mục thực thi của hệ thống:
@@ -143,7 +143,7 @@ Trước khi viết file cấu hình cho ``systemd``, cần xác định **Servi
 
 ----
 
-5. THIẾT LẬP VÀ CẤU TRÚC SYSTEMD UNIT FILE
+5. Thiết lập và cấu trúc systemd unit file
 --------------------------------------------
 
 Tạo Service Unit File tại thư mục quản lý dịch vụ hệ thống:
@@ -157,22 +157,21 @@ Nội dung chuẩn của ``myservice.service``:
 .. code-block:: ini
 
    [Unit]
-   Description-My Example C Service
-   After-network.target
+   Description=My Example C Service
+   After=network.target
 
    [Service]
-   Type-simple
-   ExecStart-/usr/local/bin/myservice
-   Restart-on-failure
-   RestartSec-2s
-   User-myservice
-   Group-myservice
+   Type=simple
+   ExecStart=/usr/local/bin/myservice
+   Restart=on-failure
+   RestartSec=2s
+   User=myservice
+   Group=myservice
 
    [Install]
-   WantedBy-multi-user.target
+   WantedBy=multi-user.target
 
-Giải thích cấu trúc 3 phần chính:
----------------------------------
+**Giải thích cấu trúc 3 phần chính:**
 
 .. code-block:: text
 
@@ -180,16 +179,16 @@ Giải thích cấu trúc 3 phần chính:
    [Service]    ──► Thực thi Binary, thiết lập User/Group, Restart Policy & Environment
    [Install]    ──► Tích hợp vào quy trình Boot hệ thống (Target hook)
 
-* ``After-network.target``: Đảm bảo mạng đã được cấu hình trước khi service khởi chạy (Ordering dependency).
-* ``Type-simple``: ``systemd`` xem process tạo bởi ``ExecStart`` là process chính của service.
-* ``Restart-on-failure``: Tự động restart sau ``2s`` nếu process kết thúc với exit status khác 0 hoặc bị killed bất ngờ.
+- ``After=network.target``: Đảm bảo mạng đã được cấu hình trước khi service khởi chạy (*Ordering dependency*).
+- ``Type=simple``: ``systemd`` xem process tạo bởi ``ExecStart`` là process chính của service.
+- ``Restart=on-failure``: Tự động restart sau ``2s`` nếu process kết thúc với exit status khác 0 hoặc bị killed bất ngờ.
 
 ----
 
-6. TẠO SYSTEM USER ĐẢM BẢO AN NINH (PRIVILEGE SEPARATION)
+6. Tạo system user đảm bảo an ninh (Privilege Separation)
 ---------------------------------------------------------
 
-Để tuân thủ nguyên tắc quyền tối thiểu (Least Privilege), tạo system user riêng không có thư mục home và shell đăng nhập:
+Để tuân thủ nguyên tắc quyền tối thiểu (*Least Privilege*), tạo system user riêng không có thư mục home và shell đăng nhập:
 
 .. code-block:: bash
 
@@ -197,7 +196,7 @@ Giải thích cấu trúc 3 phần chính:
 
 ----
 
-7. QUẢN LÝ LIFECYCLE SERVICE TRÊN SYSTEMD
+7. Quản lý lifecycle service trên systemd
 -----------------------------------------
 
 Sau khi chỉnh sửa hoặc tạo mới Unit file, bắt buộc phải báo cho ``systemd`` nạp lại cấu hình:
@@ -230,7 +229,7 @@ Sau khi chỉnh sửa hoặc tạo mới Unit file, bắt buộc phải báo cho
 
 ----
 
-8. MONITORING & LOGGING VỚI JOURNALCTL
+8. Monitoring và logging với journalctl
 ---------------------------------------
 
 ``systemd`` thu gom trực tiếp ``stdout``/``stderr`` của Service thông qua **Journald**:
@@ -248,7 +247,7 @@ Sau khi chỉnh sửa hoặc tạo mới Unit file, bắt buộc phải báo cho
 
 ----
 
-9. QUY TRÌNH DEBUG SERVICE CHUYÊN SÂU
+9. Quy trình debug service chuyên sâu
 --------------------------------------
 
 Sử dụng sơ đồ cây quyết định để khoanh vùng sự cố:
@@ -287,7 +286,9 @@ Các câu lệnh kiểm tra hữu ích:
    # Kiểm tra danh sách phụ thuộc (Dependencies)
    systemctl list-dependencies myservice
 
-10. LIÊN KẾT VỚI LINUX KERNEL INTERNALS
+----
+
+10. Liên kết với Linux Kernel Internals
 ----------------------------------------
 
 Một ``systemd service`` không phải là một loại process đặc biệt trong mắt Kernel, mà chỉ là một **User Space Abstraction**.
@@ -315,8 +316,7 @@ Một ``systemd service`` không phải là một loại process đặc biệt t
    |  └─ VFS / Procfs (/proc/<PID>)                         |
    +-------------------------------------------------------+
 
-Phân tích góc nhìn Kernel qua Syscalls (strace):
--------------------------------------------------
+**Phân tích góc nhìn Kernel qua Syscalls (strace):**
 
 Theo dõi các System Calls mà Service gửi xuống Kernel:
 
@@ -326,15 +326,15 @@ Theo dõi các System Calls mà Service gửi xuống Kernel:
 
 Các system call cốt lõi tương ứng với hoạt động của Service:
 
-* ``write(1, "myservice is working...\n", ...)``: In log ra stdout.
-* ``nanosleep()`` / ``clock_nanosleep()``: Tạo trạng thái ngủ (Sleep state) đưa Task về ``TASK_INTERRUPTIBLE``.
-* ``rt_sigaction()``: Đăng ký Signal Handler với Kernel.
-* ``exit_group()``: Thoát Process an toàn khi xử lý xong tín hiệu.
+- ``write(1, "myservice is working...\n", ...)``: In log ra stdout.
+- ``nanosleep()`` / ``clock_nanosleep()``: Tạo trạng thái ngủ (*Sleep state*) đưa Task về ``TASK_INTERRUPTIBLE``.
+- ``rt_sigaction()``: Đăng ký Signal Handler với Kernel.
+- ``exit_group()``: Thoát Process an toàn khi xử lý xong tín hiệu.
 
 ----
 
-11. TỔNG KẾT MENTAL MODEL & MÃ CÂU LỆNH TẮT
--------------------------------------------
+11. Tổng kết mental model và mã câu lệnh tắt
+--------------------------------------------
 
 Mental Model cần ghi nhớ:
 
@@ -342,8 +342,7 @@ Mental Model cần ghi nhớ:
 
    systemd  ──manages──►  Process  ──executes──►  Binary  ──requests──► System Calls ──► Kernel
 
-Bảng tra cứu nhanh các lệnh thao tác (Cheatsheet):
---------------------------------------------------
+**Bảng tra cứu nhanh các lệnh thao tác (Cheatsheet):**
 
 .. code-block:: bash
 
