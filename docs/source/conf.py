@@ -41,16 +41,23 @@ myst_enable_extensions = [
 ]
 
 # -- Options for HTML output -------------------------------------------------
-html_theme = 'sphinx_rtd_theme'
+html_theme = 'furo'
 html_static_path = ['_static']
 html_css_files = ['custom.css']
 
+html_title = 'Nhut Nguyen'
+
 html_theme_options = {
-    'navigation_depth': 4,
-    'collapse_navigation': False,
-    'sticky_navigation': True,
-    'includehidden': True,
-    'titles_only': True,
+    'light_css_variables': {
+        'color-brand-primary': '#0066cc',
+        'color-brand-content': '#0066cc',
+    },
+    'dark_css_variables': {
+        'color-brand-primary': '#00aaff',
+        'color-brand-content': '#00aaff',
+    },
+    'sidebar_hide_name': True,
+    'navigation_with_keys': True,
 }
 
 suppress_warnings = ['myst.header']
