@@ -12,4 +12,5 @@ Các bài viết tổng quan sẽ được bổ sung dần theo từng dòng MCU
    :glob:
 
    general_setup_to_develop_espidf_platform
+   device-driver-writing
    st7735-board
