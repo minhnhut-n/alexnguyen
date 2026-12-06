@@ -12,7 +12,8 @@ Logical Structure
    - Bước 3 & Bước 4: Kỹ thuật liên kết ý và nguyên tắc luyện tập.
 
 .. contents:: **Mục lục nội dung**
-   :depth: 1
+   :class: this-will-duplicate-information-and-it-is-still-useful-here
+   :depth: 2
    :local:
 
 ---

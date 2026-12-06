@@ -8,6 +8,7 @@ ROS Car — Giải thích chi tiết cấu trúc project autocar_ros
    :keywords: ROS 2, Gazebo, RViz, autocar_ros, Mobile Robot, DiffDrive, Jazzy
 
 .. contents:: **Mục lục chi tiết**
+   :class: this-will-duplicate-information-and-it-is-still-useful-here
    :depth: 2
    :local:
    :backlinks: entry

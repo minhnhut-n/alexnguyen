@@ -5,6 +5,7 @@ Các Thuật Ngữ Cốt Lõi Khi Viết Driver ST7735 Cho Board BSP
 ----------------------------------------------------------
 
 .. contents:: Mục Lục Bài Viết
+   :class: this-will-duplicate-information-and-it-is-still-useful-here
    :depth: 2
    :local:
 

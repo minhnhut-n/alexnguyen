@@ -5,8 +5,9 @@
    :class: bolditalic
 
 .. contents:: Mục lục
-   :local:
+   :class: this-will-duplicate-information-and-it-is-still-useful-here
    :depth: 2
+   :local:
 
 .. rubric:: 1. Definition (Định nghĩa)
 

@@ -8,7 +8,8 @@ Linux Service: Từ C Program đến systemd Service
    Hướng dẫn chi tiết quy trình xây dựng một Linux Service từ con số 0: khởi đầu bằng một chương trình C đơn giản, chuẩn hóa kiến trúc sản xuất (*Production-ready*), và đưa vào quản lý tập trung bằng ``systemd``. Đồng thời, kết nối tư duy quản lý Service với **Linux Kernel Internals** (Process Creation, Signals, Virtual Memory, Scheduler).
 
 .. contents:: **Mục lục điều hướng**
-   :depth: 1
+   :class: this-will-duplicate-information-and-it-is-still-useful-here
+   :depth: 2
    :local:
 
 ----

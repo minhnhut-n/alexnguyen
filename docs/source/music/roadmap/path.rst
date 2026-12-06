@@ -5,6 +5,7 @@ Lộ Trình Học Guitar Tự Nhiên Và Nhạc Lý Ứng Dụng
 =======================================================
 
 .. contents:: Mục lục tài liệu
+   :class: this-will-duplicate-information-and-it-is-still-useful-here
    :depth: 2
    :local:
 

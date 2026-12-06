@@ -7,6 +7,7 @@
    :keywords: Banana Pi, BPI-M4, RTD1395, Embedded Linux, GPIO, I2C, UART, Edge AI
 
 .. contents:: **Mục lục chi tiết**
+   :class: this-will-duplicate-information-and-it-is-still-useful-here
    :depth: 2
    :local:
    :backlinks: entry

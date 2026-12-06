@@ -9,8 +9,9 @@ unbounded to time-bounded. Rewritten from
 ``linux_embedded_study_notes.rst`` for easier reading and reuse.
 
 .. contents:: On this page
-   :local:
+   :class: this-will-duplicate-information-and-it-is-still-useful-here
    :depth: 2
+   :local:
 
 .. list-table:: The 3 examples at a glance
    :header-rows: 1

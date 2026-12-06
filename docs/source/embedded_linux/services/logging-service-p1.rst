@@ -3,6 +3,7 @@ Logging service part 1
 ======================
 
 .. contents:: Table of Contents
+   :class: this-will-duplicate-information-and-it-is-still-useful-here
    :depth: 2
    :local:
 

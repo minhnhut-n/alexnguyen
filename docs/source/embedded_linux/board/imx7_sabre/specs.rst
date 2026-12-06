@@ -7,6 +7,7 @@
    :keywords: i.MX7, SabreSD, SABRE-SD, NXP, Embedded Linux, ARM Cortex-A7, Cortex-M4
 
 .. contents:: **Mục lục chi tiết**
+   :class: this-will-duplicate-information-and-it-is-still-useful-here
    :depth: 2
    :local:
    :backlinks: entry

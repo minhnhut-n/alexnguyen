@@ -7,6 +7,7 @@
    :keywords: i.MX7, SabreSD, boot mode, serial download, UUU, u-boot, SDP, USB
 
 .. contents:: **Mục lục chi tiết**
+   :class: this-will-duplicate-information-and-it-is-still-useful-here
    :depth: 2
    :local:
    :backlinks: entry

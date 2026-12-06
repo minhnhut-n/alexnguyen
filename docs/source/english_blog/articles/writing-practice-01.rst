@@ -11,7 +11,8 @@ Writing Practice 01: Upgrade Your Writing
    - Đoạn văn tổng hợp hoàn chỉnh theo chuẩn văn phong bài luận (*Essay Style*).
 
 .. contents:: **Mục lục nội dung**
-   :depth: 1
+   :class: this-will-duplicate-information-and-it-is-still-useful-here
+   :depth: 2
    :local:
 
 ----

@@ -7,6 +7,7 @@ Bipartite Graph (Đồ thị hai phía)
    :keywords: Bipartite Graph, Đồ thị hai phía, Coloring, Graph Theory, Maximum Matching, Hopcroft-Karp, König, Ford-Fulkerson
 
 .. contents:: **Mục lục**
+   :class: this-will-duplicate-information-and-it-is-still-useful-here
    :depth: 2
    :local:
 

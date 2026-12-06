@@ -2,6 +2,7 @@ Filesystem
 ==========
 
 .. contents:: Mục Lục Bài Viết
+   :class: this-will-duplicate-information-and-it-is-still-useful-here
    :depth: 2
    :local:
 

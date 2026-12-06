@@ -9,6 +9,7 @@
    Client (ứng dụng) và Daemon (logger) giao tiếp với nhau qua **Unix Domain Socket** — một kênh IPC (Inter-Process Communication) nội bộ trên cùng một máy, sử dụng **đường dẫn file** (``/tmp/logger.sock``) làm điểm định danh thay cho địa chỉ IP và port. Tài liệu này mô tả chi tiết kiến trúc, vòng đời kết nối, cấu trúc dữ liệu địa chỉ và cơ chế xử lý dữ liệu dòng.
 
 .. contents:: Nội dung bài viết
+   :class: this-will-duplicate-information-and-it-is-still-useful-here
    :depth: 2
    :local:
 

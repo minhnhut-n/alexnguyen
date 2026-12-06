@@ -9,6 +9,7 @@
 :Updated: 2026-04
 
 .. contents:: Nội dung chính
+   :class: this-will-duplicate-information-and-it-is-still-useful-here
    :depth: 2
    :local:
 

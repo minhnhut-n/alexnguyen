@@ -8,6 +8,7 @@
 :Định hướng cốt lõi: Tập trung vào Edge AI & AI on Embedded Systems. Tận dụng lợi thế phần cứng, xử lý thời gian thực (real-time), tối ưu năng lượng, viết driver, tối ưu tài nguyên và độ tin cậy.
 
 .. contents:: Mục lục
+   :class: this-will-duplicate-information-and-it-is-still-useful-here
    :depth: 2
    :local:
 

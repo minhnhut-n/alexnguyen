@@ -3,7 +3,8 @@ Tổng hợp Kiến thức về Quãng trong Âm nhạc
 ==================================================
 
 .. contents:: Mục lục nội dung
-   :depth: 3
+   :class: this-will-duplicate-information-and-it-is-still-useful-here
+   :depth: 2
    :local:
 
 Tài liệu này hệ thống hóa toàn bộ lý thuyết nền tảng về quãng (Intervals) trong âm nhạc, từ định nghĩa quãng 5 đúng, cơ sở khoa học vật lý - toán học của việc phân loại quãng, cho đến bản chất và cách cấu tạo của Quãng 2, Quãng 3, Quãng 6 và Quãng 7.

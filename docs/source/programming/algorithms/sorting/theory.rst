@@ -10,6 +10,7 @@ Merge Sort, kèm mã nguồn minh họa bằng ngôn ngữ C và phân tích đ�
    :keywords: Sorting, Sorting Algorithms, Selection Sort, Insertion Sort, Quick Sort, Merge Sort, Big-O, Complexity, C
 
 .. contents:: **Mục lục**
+   :class: this-will-duplicate-information-and-it-is-still-useful-here
    :depth: 2
    :local:
 

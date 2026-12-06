@@ -10,6 +10,7 @@ IELTS Writing Task 2: Media and Negative News
    - Dàn ý chi tiết (*Outline*) và ghi chú nhận xét/lỗi ngữ pháp cho từng đoạn.
 
 .. contents:: **Mục lục nội dung**
+   :class: this-will-duplicate-information-and-it-is-still-useful-here
    :depth: 2
    :local:
 

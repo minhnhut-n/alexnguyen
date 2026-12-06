@@ -12,7 +12,8 @@ IELTS Writing Task 1 Notes & Review (25112026)
    - Bản dịch gốc, bản sửa tối ưu và phân tích lỗi ngữ pháp/từ vựng chi tiết.
 
 .. contents:: **Mục lục nội dung**
-   :depth: 1
+   :class: this-will-duplicate-information-and-it-is-still-useful-here
+   :depth: 2
    :local:
 
 ----
