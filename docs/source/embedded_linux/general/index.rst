@@ -20,6 +20,13 @@ mã nguồn Linux, kiến trúc kernel, ...
 
 .. toctree::
    :maxdepth: 1
+   :caption: General Yocto
+   :titlesonly:
+
+   yocto/index
+
+.. toctree::
+   :maxdepth: 1
    :caption: Learning Path
    :titlesonly:
 
