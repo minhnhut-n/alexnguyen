@@ -3,19 +3,6 @@
     margin-bottom: 1.5rem;
 }
 
-/* Fix copy button text wrapping vertically in Furo theme */
-.copybutton,
-button.copybutton,
-.highlight .copybutton {
-    white-space: nowrap !important;
-    min-width: 2.6rem !important;
-    display: inline-flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    padding: 0.2rem 0.4rem !important;
-    font-size: 0.85rem !important;
-}
-
 .sd-card {
     margin-bottom: 1rem;
 }

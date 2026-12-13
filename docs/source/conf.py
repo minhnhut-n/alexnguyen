@@ -19,13 +19,6 @@ extensions = [
     'sphinx_copybutton',
 ]
 
-# -- Options for sphinx-copybutton -------------------------------------------
-copybutton_prompt_text = r">>> |\.\.\. |\$ |# "
-copybutton_prompt_is_regexp = True
-copybutton_remove_prompts = True
-copybutton_only_copy_prompt_lines = True
-copybutton_line_continuation_character = "\\"
-
 templates_path = ['_templates']
 exclude_patterns = [
     'build', '_build', 'Thumbs.db', '.DS_Store',
