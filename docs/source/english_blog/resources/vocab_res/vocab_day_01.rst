@@ -1,10 +1,10 @@
-=============================================
-Lexical phrases cho danh sách từ vựng (Day 1)
-=============================================
+===============
+Lexical (Day 1)
+===============
 
 .. note::
 
-   - Mục tiêu: Cung cấp ``lexical phrase`` tự nhiên cho từng mục trong danh sách Day 1 để dùng với ``active recall`` và ``SRS``.
+   - Mục tiêu: Cung cấp ``lexical phrase`` kèm đoạn văn ngắn để nắm cách dùng tự nhiên trước khi đưa vào ``SRS`` và ``active recall``.
    - Lưu ý hiệu đính gốc: ``mispell`` thường là động từ (viết sai chính tả; danh từ chuẩn là ``misspelling``), ``wisp`` thường là danh từ (``a wisp of...``), ``throbs and wobbles`` là cụm danh từ/động từ, ``way off`` là cụm tính từ/trạng từ, và ``ditty`` là danh từ.
 
 .. contents:: Mục lục
@@ -24,6 +24,10 @@ Lexical phrases cho danh sách từ vựng (Day 1)
 - ``shrinking``: ``a shrinking pool of talent`` (nguồn nhân lực đang thu hẹp)
 - ``spectacle``: ``a breathtaking spectacle to behold`` (cảnh tượng ngoạn mục để chiêm ngưỡng)
 
+**1.2. Đoạn văn mẫu**
+
+- Engineers must ``grasp the significance of`` layout constraints and stay ``spatially aware of`` every clearance. Relying on ``seemingly insubstantial evidence`` is risky when facing ``a shrinking pool of talent``, yet a well-tuned system still offers ``a breathtaking spectacle to behold``.
+
 ----
 
 .. rubric:: 2. Nhóm 2: Sắc thái, nghi thức và phân loại
@@ -37,6 +41,10 @@ Lexical phrases cho danh sách từ vựng (Day 1)
 - ``taxonomic``: ``taxonomic classification system`` (hệ thống phân loại học)
 - ``genus``: ``belong to the same genus`` (thuộc cùng một chi)
 - ``species``: ``an endangered species`` (loài có nguy cơ tuyệt chủng)
+
+**2.2. Đoạn văn mẫu**
+
+- Old monuments ``tower majestically over`` the valley where rulers once chose to ``inter the remains in`` stone vaults. Modern biologists sometimes ``challenge orthodox views`` inside a ``taxonomic classification system`` to clarify whether two organisms ``belong to the same genus`` or represent ``an endangered species``—always needing ``a tactful way to phrase it`` during peer review.
 
 ----
 
@@ -52,6 +60,10 @@ Lexical phrases cho danh sách từ vựng (Day 1)
 - ``adequately``: ``adequately address the issue`` (giải quyết thỏa đáng vấn đề)
 - ``heroic reserves of patience``: ``draw on heroic reserves of patience`` (dựa vào sự kiên nhẫn phi thường)
 
+**3.2. Đoạn văn mẫu**
+
+- After ``an intensive period of study``, a writer must ``persistently pursue a goal`` and keep ``a calm and dignified bearing`` even when reviewers flag people who ``commonly misspell technical terms``. You can only ``adequately address the issue`` and ``submit a revised manuscript`` if you ``draw on heroic reserves of patience``.
+
 ----
 
 .. rubric:: 4. Nhóm 4: Mức độ, trạng thái và hình ảnh gợi tả
@@ -66,6 +78,10 @@ Lexical phrases cho danh sách từ vựng (Day 1)
 - ``way off``: ``way off the mark`` (sai lệch hoàn toàn so với thực tế)
 - ``ditty``: ``hum a catchy ditty`` (ngân nga một giai điệu ngắn bắt tai; danh từ)
 
+**4.2. Đoạn văn mẫu**
+
+- When the first estimate proved ``way off the mark``, a ``preposterously overcomplicated`` patch left only ``a faint glimmer of hope``. Tracing ``every throb and wobble`` felt like chasing ``a wisp of smoke``, so the team took a break to ``hum a catchy ditty``—knowing each bug trace is ``as unique as a snowflake``.
+
 .. tip::
 
-   Khi nạp vào ``Anki``, đặt ``lexical phrase`` ở mặt trước kèm ngữ cảnh ngắn, và đặt nghĩa tiếng Việt + 1 câu ví dụ tự viết ở mặt sau để tăng ``involvement load``.
+   Khi ôn bằng ``active recall``, hãy đọc to từng đoạn văn mẫu rồi tự che ``lexical phrase`` để viết lại từ trí nhớ trước khi kiểm tra đáp án.
