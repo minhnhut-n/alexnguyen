@@ -8,7 +8,7 @@ từ Linux user, system programming, kernel, device tree cho đến BSP engineer
    :maxdepth: 1
    :titlesonly:
 
-   level-00-linux-user/index
+   level-00-linux-user-command/index
    level-01-linux-system-programming/index
    level-02-embedded-linux/index
    level-03-kernel-build/index

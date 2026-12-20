@@ -14,4 +14,5 @@ shell, quản lý filesystem, các command line tools cơ bản và hiểu về 
    shell
    filesystem
    process
-   command-line
+   common
+   network
