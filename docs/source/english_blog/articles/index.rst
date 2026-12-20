@@ -12,3 +12,4 @@ Technical articles and in-depth analysis.
    writing-practice-01
    writing-practice-task1-25112026
    writing-practice-task2-27112026
+   reading-practice-note

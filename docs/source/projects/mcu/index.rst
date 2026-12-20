@@ -9,3 +9,4 @@ Các project về vi điều khiển, firmware, RTOS, STM32, ESP32, AVR.
    :titlesonly:
 
    esp_dashboard/index
+   device-driver-rf24/index
