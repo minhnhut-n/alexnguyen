@@ -10,3 +10,5 @@ Step-by-step guides and how-tos.
    destination-b1/index
    destination-b2/index
    destination-c1-c2/index
+   how_to_learn_vocab.rst
+   
