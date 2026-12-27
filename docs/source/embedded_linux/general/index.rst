@@ -24,6 +24,13 @@ mã nguồn Linux, kiến trúc kernel, ...
    :titlesonly:
 
    yocto/index
+   
+.. toctree::
+   :maxdepth: 1
+   :caption: General Armbian
+   :titlesonly:
+
+   armbian/index
 
 .. toctree::
    :maxdepth: 1
