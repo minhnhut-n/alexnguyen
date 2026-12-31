@@ -1,5 +1,5 @@
 ===========================================
-Thank-you letter writing and grammar notes
+IELTS Writing Task 1 Notes Thank you letter
 ===========================================
 
 .. note::
